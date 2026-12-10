@@ -22,8 +22,8 @@ Run these commands as root on your VPS:
 
 ```
 apt update && apt install git -y
-git clone https://github.com/PookieCloud/PookieCloud-VPS-BOT.git
-cd PookieCloud-VPS-BOT
+git clone https://github.com/PookieCloud/RAVEZHOST-VPS-BOT.git
+cd RAVEZHOST-VPS-BOT
 chmod +x install.sh
 ./install.sh
 ```
